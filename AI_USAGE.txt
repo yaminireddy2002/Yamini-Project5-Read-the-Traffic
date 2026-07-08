@@ -1,0 +1,24 @@
+Project 5 – Read the Traffic
+Student Name: Yamini
+
+Artificial intelligence was used as a support tool for this project.
+
+AI-Assisted Tasks:
+- Helped organize the detector code structure.
+- Helped improve grammar and clarity in REPORT.docx and MEMO.docx.
+- Helped format the README file.
+- Helped explain the assignment requirements and rubric.
+- Helped review the findings for readability.
+
+Work I Verified Myself:
+- Verified that the program builds a per-host baseline.
+- Verified that the detector identifies all three required anomalies:
+  beaconing, port scan, and exfiltration.
+- Verified that each finding includes baseline-based evidence.
+- Verified that the recommendations are understandable and appropriate.
+- Reviewed the final REPORT.docx, MEMO.docx, README.txt, and code before submission.
+
+I understand that I am responsible for the final submission and every conclusion included in this project.
+
+Signed,
+Yamini
