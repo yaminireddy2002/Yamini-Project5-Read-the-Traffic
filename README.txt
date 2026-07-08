@@ -9,6 +9,7 @@ Files Included:
 - window_flows.csv
 - gpu_fabric_check.sh
 - REPORT.docx
+- MEMO.docx
 - AI_USAGE.txt
 - README.txt
 
